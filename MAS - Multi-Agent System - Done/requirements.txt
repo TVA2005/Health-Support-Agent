@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+scikit-learn
+pandas
+numpy
+joblib
+google-generativeai
+Pillow
+streamlit
+requests
+python-dotenv
